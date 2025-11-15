@@ -454,7 +454,6 @@ function node_export_prepare_node(&$original_node) {
   $user = user_load($node->revision_uid);
   $node->revision_mail = $user->mail;
   
-  
   // Export file fields.
   node_export_file_field_export($node, $original_node);
 
